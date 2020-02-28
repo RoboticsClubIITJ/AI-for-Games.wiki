@@ -18,4 +18,4 @@ We are a group of students belonging to STAIRS community, IIT Jodhpur. We have i
 > 4.  https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-1-introduction/
 > 5.  https://stackabuse.com/minimax-and-alpha-beta-pruning-in-python/
 > 6.  https://github.com/Cledersonbc/tic-tac-toe-minimax
-> 7.  
+> 7.  https://www.youtube.com/watch?feature=player_embedded&v=cwbjLIahbv8
